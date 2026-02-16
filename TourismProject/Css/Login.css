@@ -1,0 +1,115 @@
+body {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/San_Narciso_Town_Plaza_%26_Church%2C_Zambales%2C_Aug_2025.jpg/1920px-San_Narciso_Town_Plaza_%26_Church%2C_Zambales%2C_Aug_2025.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    background-position: center;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+.ParentContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 350px;
+    width: 600px;
+    box-shadow: 0px 0px 62px 19px rgba(63, 61, 61, 0.57);
+    position: absolute;
+    margin-top: 100px;
+    border-radius: 20px;
+    
+}
+    .child1 {
+        background-color: white;
+        height:350px;
+        width: 300px;
+        position: relative;
+        border-radius: 20px 200px 200px 20px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        transition: 0.5s ease;
+        flex-direction: column;
+        z-index: 1;
+    }
+        .child1 button {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            opacity: 0;
+            transition: 3s ease;
+        }
+    .createAccount {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        width: 300px;
+        height: 350px;
+        opacity: 0;
+        z-index: -1;
+        justify-content: center;
+        left: 0;
+        transition: 2s ease;
+        
+    }
+        .createAccount input {
+            position: relative;
+            justify-content: center;
+            margin: 5px;
+            padding: 5px;
+            width: 200px;
+            border: none;
+            margin-left: 40px;
+            border-radius: 5px;
+        }
+        .createAccount button {
+            margin: 5px;
+            padding: 5px;
+            width: 210px;
+            border: none;
+            border-radius: 5px;
+            background-color: white;
+            color: rgb(71, 180, 138);
+            font-weight: bold;
+            cursor: pointer;
+            margin-left: 40px;
+            margin-top: 40px;
+        }
+    .child2 {
+        transition: 0.5s ease;
+        height:350px;
+        width: 300px;
+        position: relative;
+        border-radius: 0 20px 20px 0;
+        
+    }
+    .child2 form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+       
+    }
+        
+            
+    .child2 form input {
+        margin: 10px;
+        padding: 10px;
+        width: 80%;
+        border: none;
+        border-radius: 5px;
+    }
+    .child2 form button {
+        margin: 10px;
+        padding: 10px;
+        width: 80%;
+        border: none;
+        border-radius: 5px;
+        background-color: white;
+        color: rgb(71, 180, 138);
+        font-weight: bold;
+        cursor: pointer;
+    }

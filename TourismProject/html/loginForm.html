@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="C:\Users\Blakk\Documents\TourismProject\Css\Login.css">
+        
+    </head>
+<body>
+    <div class="ParentContainer">
+        <div class="child1" id="child11">
+            <button id="buttonn" onclick="location.reload();">Go back</button>
+            <h1 id="h111">Hello there!</h1>
+
+                
+        </div>
+        <div class="child2" id="child22">
+            <h1 style="text-align: center; margin-top: 50px;">Login</h1>
+            <form action="#" method="post">
+                
+                <input type="text" name="username" placeholder="Username" required>
+                
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+                <button type="button" onclick="clickMe()">Register</button>
+            </form>
+            
+        </div>
+        <div class="createAccount" id="buttonn1">
+                    <h1>Create</h1>
+                        <form action="#" method="post">
+                        <input type="text" name="newUsername" placeholder="Username" required>
+                        <input type="password" name="newPassword" placeholder="Password" required>
+                        <input type="password" name="newPassword" placeholder="Re-enter Password" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                        <button type="submit" >Create Account</button>
+                    </form>
+                </div>
+                
+    </div>
+    <script>
+        function clickMe() {
+            document.getElementById('child11').style.transform = "translateX(300px)";
+            document.getElementById('child11').style.zIndex = "1";
+            document.getElementById('child22').style.opacity = "1%";
+            document.getElementById('child22').style.zIndex = "-1";
+            document.getElementById('child11').style.borderRadius = "200px 20px 20px 200px";
+            document.getElementById('h111').innerHTML = "Let's create your account!";
+            document.getElementById('h111').style.textAlign = "center";
+            document.getElementById('buttonn').style.opacity = "100%";
+
+            document.getElementById('buttonn1').style.opacity = "100%";
+            document.getElementById('buttonn1').style.zIndex = "1";
+
+        }
+    </script>
+</body>
+</html>
